@@ -10,7 +10,7 @@ Bağımsız Drive klasörü: https://drive.google.com/drive/folders/1mqsFIlNXvyE
 - Grup eşleştirmesi: `Dev Adım - Grup Eşleştirmeleri ve Puan Durumu` dosyasındaki `Grup Eslestirmeleri` sekmesi.
 - Takım, sporcu, antrenör ve maç katılımı: `apps-script/Code.gs` için yeni Dev Adım Apps Script projesinde `setup()` çalıştırıldıktan sonra oluşan kulüp çalışma kitabı.
 
-Başlık satırlarını değiştirmeyin. Apps Script dağıtım URL'leri oluşturulduktan sonra yalnız `assets/config.js` içindeki boş `API_URL`, `ANNOUNCEMENT_API_URL` ve `PRODUCT_API_URL` alanlarına yazılmalıdır.
+Başlık satırlarını değiştirmeyin. Canlı takım, sporcu, antrenör, maç ve katılım girişleri `Dev Adım - Canlı Takım Sporcu ve Katılım Verileri` dosyasından; duyuru ve ürün girişleri kendi Dev Adım dosyalarından okunur. Üç servis bağlantısı `assets/config.js` içinde etkinleştirilmiştir.
 
 GitHub Pages üzerinde çalışan, Google Sheets ve Drive ile entegre sezon/takım takip uygulaması. Arayüz HTML5, CSS3 ve saf JavaScript ile hazırlanmıştır; derleme adımı gerektirmez.
 
