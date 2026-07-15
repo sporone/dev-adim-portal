@@ -1,0 +1,1 @@
+window.SPOR_OKULU_MULTI_CLUB_MATCHES=[];

@@ -1,0 +1,1 @@
+window.SPOR_OKULU_ANNOUNCEMENTS={sourceId:'1UpNYg7t5p4kcdnhXF5s5PWg-cTQ_I1mu304rt0FVoe4',sourceUrl:'https://docs.google.com/spreadsheets/d/1UpNYg7t5p4kcdnhXF5s5PWg-cTQ_I1mu304rt0FVoe4/edit',items:[]};

@@ -1,0 +1,1 @@
+window.SPOR_OKULU_PRODUCTS={spreadsheetId:'1A8m8MgDw-rdzZXwVyFw3OfVb17dUn6DbRrra5XaOD6Y',sourceUrl:'https://docs.google.com/spreadsheets/d/1A8m8MgDw-rdzZXwVyFw3OfVb17dUn6DbRrra5XaOD6Y/edit',deliveryPoints:[],categories:[],items:[]};
